@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Glow Bloom Text (Lite)",
+  "version": "1.4",
+  "description": "Smooth neon glow text without melting your browser",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
